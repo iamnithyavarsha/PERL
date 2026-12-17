@@ -1,0 +1,12 @@
+@tools=("blast","fasta","Clustal Omega");
+print"Original array:@tools\n";
+push(@tools,"EMBOSS");
+print"After push:@tools\n";
+pop(@tools);
+print"After pop:@tools\n";
+unshift(@tools,"Python");
+print"After unshift:@tools\n";
+shift(@tools);
+print"After shift:@tools\n";
+splice(@tools,1,0,"Perl");
+print"After insertion:@tools\n";
